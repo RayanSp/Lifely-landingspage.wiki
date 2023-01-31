@@ -35,7 +35,10 @@ Voordat ik ging bouwen, ben ik wat ideeën uit gaan werken op papier.
 Ik ben begonnen met een mobile schets, en heb daar uiteindelijk een breakdown schets van gemaakt. 1 voor HTML en 1 voor CSS. 
 ![Foto 11-01-2023 12 19 24](https://user-images.githubusercontent.com/112861069/213661160-603c893c-4175-4609-9bca-2ea8372336d7.jpg)
 
+![Foto 31-01-2023 15 48 38](https://user-images.githubusercontent.com/112861069/215793671-e8a1e3d6-6197-44a2-a591-4b6cd07c29bf.jpg)
+
 Verder heb ik ook nog een schets gemaakt van een animatie die ik in de website wilden toevoegen. 
+![Foto 31-01-2023 15 45 25](https://user-images.githubusercontent.com/112861069/215793650-f9414d74-dd7f-4946-933a-95e351d1e279.jpg)
 
 
 Toen ik hiermee klaar was, heb ik een begin gemaakt een de mobile pagina.
