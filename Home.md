@@ -37,6 +37,9 @@ Ik ben begonnen met een mobile schets, en heb daar uiteindelijk een breakdown sc
 
 ![Foto 31-01-2023 15 48 38](https://user-images.githubusercontent.com/112861069/215793671-e8a1e3d6-6197-44a2-a591-4b6cd07c29bf.jpg)
 
+![Foto 31-01-2023 16 09 44](https://user-images.githubusercontent.com/112861069/215799063-03c7524e-8868-4d2f-b2f6-27e23fc55ad1.jpg)
+
+
 Verder heb ik ook nog een schets gemaakt van een animatie die ik in de website wilden toevoegen. 
 ![Foto 31-01-2023 15 45 25](https://user-images.githubusercontent.com/112861069/215793650-f9414d74-dd7f-4946-933a-95e351d1e279.jpg)
 
