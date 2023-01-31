@@ -37,4 +37,18 @@ Ik ben begonnen met een mobile schets, en heb daar uiteindelijk een breakdown sc
 Verder heb ik ook nog een schets gemaakt van een animatie die ik in de website wilden toevoegen. 
 
 
+Toen ik hiermee klaar was, heb ik een begin gemaakt een de mobile pagina.
+
+
+## Bouwen
+
+Om te beginnen had ik alles wat ik wilde toevoegen, kijkend naar mijn schets, in de mobile website gezet met HTML. Zonder iets te stylen. Ik had dus een best lange pagina met alleen HTML. 
+
+Toen ik klaar was met het toevoegen van de HTML, ben ik de mobile versie gaan stylen. Tot op dit punt waren er niet echt moeilijkheden.
+
+Nu had ik een volledige mobile pagina, maar wel nog zonder interactie. Maar voordat ik met de interactie aan de slag ging, ben ik media-queries gaan toepassen. Dit was namelijk de eerste keer dat ik media-queries heb gebruikt, en het ging best soepel. Ik heb eerst bij een min-width de body een andere kleur gegeven om zo te kijken of alles werkte. Vervolgens ben ik bezig geweest om de website responsive te maken. 
+
+Nadat dit redelijk was gelukt ben ik bezig geweest met een interactie, namelijk een dropdown. 
+
+
 
