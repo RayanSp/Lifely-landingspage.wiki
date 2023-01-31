@@ -24,7 +24,7 @@ We hebben goedkeuring gekregen en daarbij ook nog een drive bestand, waar allerl
 
 Hier een foto van de drive en een link naar hun document:
 https://docs.google.com/document/d/17v45gjHfjY7Kcujc8TONR35Miyec3GBl86TELW9xLRo/edit# 
-![image](https://user-images.githubusercontent.com/112861069/215786994-7d0019cc-7efa-450c-a0d4-89a0407724d5.png)
+![image](https://user-images.githubusercontent.com/112861069/215786994-7d0019cc-7efa-450c-a0d4-89a0407724d5.png width:100)
 
 Voor de rest was er geen design vanuit hun kant, dus lag het volledig aan ons hoe wij de website zouden bouwen. 
 
@@ -32,9 +32,9 @@ Voordat ik ging bouwen, ben ik wat ideeën uit gaan werken op papier.
 
 ## Ontwerpen
 Ik ben begonnen met een mobile schets, en heb daar uiteindelijk een breakdown schets van gemaakt. 1 voor HTML en 1 voor CSS. 
-
+![Foto 11-01-2023 12 19 24](https://user-images.githubusercontent.com/112861069/213661160-603c893c-4175-4609-9bca-2ea8372336d7.jpg)
 
 Verder heb ik ook nog een schets gemaakt van een animatie die ik in de website wilden toevoegen. 
 
 
-![Foto 11-01-2023 12 19 24](https://user-images.githubusercontent.com/112861069/213661160-603c893c-4175-4609-9bca-2ea8372336d7.jpg)
+
