@@ -24,7 +24,7 @@ We hebben goedkeuring gekregen en daarbij ook nog een drive bestand, waar allerl
 
 Hier een foto van de drive en een link naar hun document:
 https://docs.google.com/document/d/17v45gjHfjY7Kcujc8TONR35Miyec3GBl86TELW9xLRo/edit# 
-![image](https://user-images.githubusercontent.com/112861069/215786994-7d0019cc-7efa-450c-a0d4-89a0407724d5.png width:100)
+![image](https://user-images.githubusercontent.com/112861069/215786994-7d0019cc-7efa-450c-a0d4-89a0407724d5.png)
 
 Voor de rest was er geen design vanuit hun kant, dus lag het volledig aan ons hoe wij de website zouden bouwen. 
 
