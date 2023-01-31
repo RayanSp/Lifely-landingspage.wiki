@@ -7,6 +7,7 @@
  * [Ontwerpen](#ontwerpen)
  * [bouwen](#bouwen)
  * [integreren](#integreren)
+ * [Testen](#testen)
 
 
 ## Analyseren 
@@ -50,5 +51,21 @@ Nu had ik een volledige mobile pagina, maar wel nog zonder interactie. Maar voor
 
 Nadat dit redelijk was gelukt ben ik bezig geweest met een interactie, namelijk een dropdown. 
 
+Door op de pijl te drukken, komt er meer informatie tevoorschijn. Dit is bij alle 5 de stappen toegevoegd. 
+![image](https://user-images.githubusercontent.com/112861069/215789305-826a4509-7e42-46c1-a3ea-f46c5d0f75f5.png)
 
 
+Tijdens het bouwen heb ik geprobeerd alles toe te passen wat we de afgelopen tijd hebben geleerd. Dat is naar mijn mening redelijk gelukt. 
+
+Ik heb namelijk; Custom properties gebruikt, een formulier gemaakt, de website responsive gemaakt dmv media-queries, animaties geschetst en gebouwd, verder hebben we weer een debriefing getypt en een opdracht dus gerealiseerd voor een opdrachtgever. Ik denk dus dat dit zeker een geslaagde opdracht wa. 
+
+
+
+## Integreren 
+Nadat ik klaar was met het bouwen, heb ik de pagina een live-link gegeven. Hierdoor konden andere mijn werk bekijken om feedback te geven dmv issues. 
+
+
+## Testen
+Tijdens het werken aan de opdracht heb ik dmv de live-server extensie mijn werk gecontroleerd en dus gekeken of alles werkte. Zo heb ik de website grotendeels afgemaakt. Vervolgens heb ik wat andere testen gedaan, zoals een lighthouse test om te kijken of mijn website toegankelijk is. Verder heb ik ook nog een handmatige test gedaan, zonder muis dus. 
+
+Na wat testen uit te voeren heb ik bepaalde dingen nog verbeterd.   
