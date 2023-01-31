@@ -69,3 +69,9 @@ Nadat ik klaar was met het bouwen, heb ik de pagina een live-link gegeven. Hierd
 Tijdens het werken aan de opdracht heb ik dmv de live-server extensie mijn werk gecontroleerd en dus gekeken of alles werkte. Zo heb ik de website grotendeels afgemaakt. Vervolgens heb ik wat andere testen gedaan, zoals een lighthouse test om te kijken of mijn website toegankelijk is. Verder heb ik ook nog een handmatige test gedaan, zonder muis dus. 
 
 Na wat testen uit te voeren heb ik bepaalde dingen nog verbeterd.   
+
+
+## Presentatie opdrachtgever
+Bij het presenteren was de opdrachtgever erg blij met mijn werk, hij vond dat het er goed uitzag en zag dat er moeite in was gestoken. 
+
+Verder had hij wel wat feedback, zo gaf hij aan dat ik misschien in het vervolg iets meer moet schetsen en zei hij dat ik een SVG in een list moest zetten en niet erbuiten. Deze feedback heb ik genoteerd en neem ik mee naar het volgende semester. 
